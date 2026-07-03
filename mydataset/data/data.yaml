@@ -1,0 +1,8 @@
+train: /root/ultralytics/mydataset/data/train/images
+val: /root/ultralytics/mydataset/data/val/images
+test: /root/ultralytics/mydataset/data/test/images
+
+nc: 4
+names: ["鳄纹裂缝","横向裂缝","纵向裂缝","坑洞"]
+#更多免费数据集见www.youluoyuan.com，加Q群307531422可帮找数据集
+#数据集之训练集、验证集、测试集划分脚本见 https://www.youluoyuan.com/544.html
